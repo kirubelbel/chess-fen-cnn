@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.pkl
+dataset/
+real_tiles/
+debug_crops/
+eval_heldout/
+grid_checks/
+fen_candidates.tsv
+lichess_review.txt
