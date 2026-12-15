@@ -10,3 +10,5 @@ eval_heldout/
 grid_checks/
 fen_candidates.tsv
 lichess_review.txt
+assets/
+board image/
