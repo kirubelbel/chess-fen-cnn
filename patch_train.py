@@ -1,0 +1,1 @@
+from pathlib import Path; p = Path('train.py'); s = p.read_text(encoding='utf-8'); assert 'epochs: int = 8' in s; s = s.replace('epochs: int = 8', 'epochs: int = 20', 1); p.write_text(s, encoding='utf-8'); print('Set default epochs to 20')
